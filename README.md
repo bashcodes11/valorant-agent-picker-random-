@@ -15,9 +15,8 @@ Initiator
 
 It gives you an agent for that role.
 
-How to run
-Download the valorant agent picker.py file
-run it with vscode (or your ide of choice
-Notes
+How to run:
+Download the "valorant agent picker.py" file,
+run it with vscode (or your ide of choice)
 
 Still learning, so it’s not perfect. Might improve it later.
